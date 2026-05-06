@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeraVet.API", "HeraVet.API\HeraVet.API.csproj", "{302945E3-E93D-4F31-9B65-CFC7A3E98187}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeraVet.API.Core", "HeraVet.API.Core\HeraVet.API.Core.csproj", "{175A6ACD-AA15-473B-88B3-FC0017EC558C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeraVet.API.Business", "HeraVet.API.Business\HeraVet.API.Business.csproj", "{9237BFD8-54B2-487D-8851-04ABFA6A05BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeraVet.API.DataAccess", "HeraVet.API.DataAccess\HeraVet.API.DataAccess.csproj", "{39B84A29-FF9A-482D-B34D-EE6BE2B55081}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{302945E3-E93D-4F31-9B65-CFC7A3E98187}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{302945E3-E93D-4F31-9B65-CFC7A3E98187}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{302945E3-E93D-4F31-9B65-CFC7A3E98187}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{302945E3-E93D-4F31-9B65-CFC7A3E98187}.Release|Any CPU.Build.0 = Release|Any CPU
+		{175A6ACD-AA15-473B-88B3-FC0017EC558C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{175A6ACD-AA15-473B-88B3-FC0017EC558C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{175A6ACD-AA15-473B-88B3-FC0017EC558C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{175A6ACD-AA15-473B-88B3-FC0017EC558C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9237BFD8-54B2-487D-8851-04ABFA6A05BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9237BFD8-54B2-487D-8851-04ABFA6A05BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9237BFD8-54B2-487D-8851-04ABFA6A05BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9237BFD8-54B2-487D-8851-04ABFA6A05BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39B84A29-FF9A-482D-B34D-EE6BE2B55081}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39B84A29-FF9A-482D-B34D-EE6BE2B55081}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39B84A29-FF9A-482D-B34D-EE6BE2B55081}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39B84A29-FF9A-482D-B34D-EE6BE2B55081}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
